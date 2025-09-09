@@ -2,7 +2,7 @@
 
 This is the sub-system that handles data transmission from an electric vehicle to a **Road-Side Unit**, covering a distance of **~400m**, using **LoRa with FH-SS** as a transmission medium and **Docker-hosted InfluxDB and Grafana** for the software stack custom-made for the ART TU E17 electric vehicle ECU, having a refresh time of **1 second**.
 
-It was developed during my 2nd year volunteering at **ART TU Cluj-Napoca Formula Student Team** and also served as my bachelor thesis subject.
+It was developed during my 2nd year volunteering at **ART TU Cluj-Napoca Formula Student Team** and also served as my bachelor thesis subject. (2024 - 2025)
 
 If you want to skip the boring details and just see the system, **click [here.](#screenshots)**
 
